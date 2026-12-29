@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DIDACTA · EDUCAUSE 2026</title>
+<meta name="description" content="DIDACTA: qué vimos en el EDUCAUSE Symposium | Instructional Design in the Age of AI: Rethinking Roles, Work, and Capacity, por qué le importa al área y recomendaciones.">
+<meta property="og:title" content="DIDACTA · EDUCAUSE 2026">
+<meta property="og:description" content="DIDACTA: qué vimos en el EDUCAUSE Symposium | Instructional Design in the Age of AI: Rethinking Roles, Work, and Capacity, por qué le importa al área y recomendaciones.">
+<meta property="og:type" content="website">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3QL4SS1MNE"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-3QL4SS1MNE');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<style>
+/* Estilo LED: cabezote y héroe oscuros, Source Sans 3 + Source Serif 4, amarillo como acento, esquinas rectas. */
+:root{
+  --negro:#191916; --tinta:#1f1f1c; --gris-900:#333331; --gris-700:#595959; --gris-500:#73726d; --gris-300:#bab9b3;
+  --gris-200:#e0dfda; --gris-100:#f0efea; --fondo:#fcfcfa; --blanco:#ffffff; --amarillo:#ffe41e; --amarillo-osc:#e0b800; --amarillo-claro:#fff8cc;
+  --O:#5b4a8b; --O-bg:#efecf6; --F:#0b7310; --F-bg:#eaf4ea; --E:#a85a00; --E-bg:#fbefe0; --C:#1f5786; --C-bg:#e6eef6;
+  --sans:"Source Sans 3","Segoe UI",Arial,sans-serif; --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --ancho:1240px; color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(80px + env(safe-area-inset-top,0px))}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+body{margin:0;background:var(--fondo);color:var(--tinta);font-family:var(--serif);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--negro)}
+a{color:var(--tinta);text-decoration-color:var(--amarillo-osc);text-decoration-thickness:2px;text-underline-offset:3px}
+a:hover{background:var(--amarillo);text-decoration:none}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--amarillo-osc);outline-offset:2px}
+.in{max-width:var(--ancho);margin:0 auto;padding-left:max(24px, env(safe-area-inset-left,0px));padding-right:max(24px, env(safe-area-inset-right,0px))}
+@media (max-width:600px){ .in{padding-left:max(16px, env(safe-area-inset-left,0px));padding-right:max(16px, env(safe-area-inset-right,0px))} }
+h1,h2,h3,h4{font-family:var(--sans);text-wrap:balance;margin:0;line-height:1.2;color:var(--tinta)}
+h2{font-size:clamp(28px,3.2vw,34px);font-weight:400}
+h3{font-size:22px;font-weight:600}
+h4{font-size:18px;font-weight:600}
+p{margin:0}
+.etq{font-family:var(--sans);font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--gris-500);font-weight:600;display:block}
+.saltar{position:absolute;left:-999px}
+.saltar:focus{left:16px;top:8px;z-index:50;background:var(--amarillo);padding:8px 12px}
+
+/* Cabezote */
+.cabezote{background:var(--negro);color:var(--fondo);position:sticky;top:env(safe-area-inset-top,0px);z-index:20;border-bottom:1px solid #2e2e2a}
+.cabezote .in{min-height:72px;display:flex;align-items:center;gap:24px}
+.marca{display:flex;align-items:center;gap:14px;color:var(--fondo);text-decoration:none;min-width:0}
+.marca:hover{background:none}
+.marca-logo{display:block;height:44px;width:auto;flex:none}
+.marca-t{font-family:var(--sans);font-size:18px;font-weight:400;padding-left:14px;border-left:1px solid #6b6a64;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.menu{margin-left:auto;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.menu::-webkit-scrollbar{display:none}
+.menu a{font-family:var(--sans);font-weight:600;font-size:16px;color:var(--fondo);text-decoration:none;padding:8px 12px;white-space:nowrap;letter-spacing:.01em}
+.menu a:hover,.menu a.on{background:none;box-shadow:inset 0 -3px 0 var(--amarillo)}
+@media (max-width:900px){ .cabezote .in{flex-wrap:wrap;gap:0 16px;padding-block:10px} .menu{margin-left:0;width:100%;margin-top:6px} .menu a{font-size:15px;padding:6px 10px 8px} .marca-t{font-size:16px} }
+@media (max-width:480px){ .marca-t{display:none} }
+
+/* Héroe */
+.heroe{background:var(--negro);color:var(--fondo)}
+.heroe .in{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:40px;align-items:center;padding-block:56px}
+.heroe .etq{color:var(--gris-300)}
+.heroe h1{font-weight:300;font-size:clamp(34px,4.6vw,52px);line-height:1.12;color:var(--fondo);margin:10px 0 18px}
+.heroe .lead{font-size:19px;line-height:1.6;color:#ecebe6}
+.heroe .meta{font-family:var(--sans);font-size:15px;color:var(--gris-300);margin-top:18px;display:flex;flex-wrap:wrap;gap:4px 18px}
+.cifras{display:grid;grid-template-columns:1fr 1fr;border:1px solid #3d3d38}
+.cifra{padding:20px 22px;border:1px solid #3d3d38;font-family:var(--sans)}
+.cifra b{display:block;font-weight:300;font-size:40px;line-height:1.1;color:var(--amarillo);font-variant-numeric:tabular-nums}
+.cifra span{font-size:15px;color:#d6d5cf;line-height:1.45;display:block;margin-top:6px}
+@media (max-width:860px){ .heroe .in{grid-template-columns:1fr;padding-block:40px} }
+
+/* Secciones */
+main section{padding-block:64px 8px}
+.cab-sec{border-top:1px solid var(--gris-200);padding-top:28px;margin-bottom:26px;max-width:72ch;display:grid;gap:10px}
+.cab-sec p{color:var(--gris-700)}
+
+.puntos{list-style:none;margin:0;padding:0;display:grid;gap:0;counter-reset:p;max-width:880px}
+.puntos li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:8px 28px;padding:18px 0;border-bottom:1px solid var(--gris-200)}
+.puntos li strong{font-family:var(--sans);font-weight:600;font-size:18px;line-height:1.35}
+@media (max-width:640px){ .puntos li{grid-template-columns:1fr} }
+
+.nota{border-left:4px solid var(--amarillo-osc);background:var(--amarillo-claro);padding:16px 20px;margin:26px 0 0;max-width:880px}
+.nota h3,.nota h4{font-size:17px;margin-bottom:8px}
+.nota ul,.nota ol{margin:0;padding-left:20px;display:grid;gap:6px}
+
+/* Dimensiones */
+.dimnav{display:flex;flex-wrap:wrap;gap:0;margin-bottom:30px;border:1px solid var(--gris-200);background:var(--blanco);width:max-content;max-width:100%}
+.dimnav a{display:inline-flex;align-items:center;gap:10px;padding:10px 16px;font-family:var(--sans);font-weight:600;font-size:15px;text-decoration:none;border-right:1px solid var(--gris-200)}
+.dimnav a:last-child{border-right:0}
+.cuad{width:12px;height:12px;background:var(--c);flex:none;display:inline-block}
+.dim{margin-bottom:56px}
+.dim-cab{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px;border-bottom:3px solid var(--c);padding-bottom:10px;margin-bottom:16px}
+.dim-cab h3{font-size:clamp(24px,2.6vw,30px);font-weight:400;display:flex;align-items:center;gap:12px}
+.dim-cab .ver{font-family:var(--sans);font-size:15px;font-weight:600}
+.dim .lead{max-width:72ch;font-size:18px;margin-bottom:20px}
+.hallazgos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));border-top:1px solid var(--gris-200);border-left:1px solid var(--gris-200);background:var(--blanco)}
+.hallazgo{padding:18px 20px;border-right:1px solid var(--gris-200);border-bottom:1px solid var(--gris-200);display:flex;flex-direction:column;gap:8px;min-width:0}
+.hallazgo p{font-size:16px}
+.hallazgo ul{margin:0;padding-left:18px;font-size:15.5px;color:var(--gris-900);display:grid;gap:4px}
+.fuente{font-family:var(--sans);font-size:14px;color:var(--gris-700);margin-top:auto;padding-top:8px}
+.fuente b{font-weight:600;color:var(--tinta)}
+
+/* Áreas */
+.pestanas{display:flex;flex-wrap:wrap;gap:0;border-bottom:1px solid var(--gris-300);margin-bottom:24px}
+.pestanas button{font-family:var(--sans);font-size:16px;font-weight:600;padding:10px 16px;border:0;background:none;color:var(--gris-700);cursor:pointer;margin-bottom:-1px;border-bottom:3px solid transparent}
+.pestanas button:hover{color:var(--tinta)}
+.pestanas button[aria-selected="true"]{color:var(--tinta);border-bottom-color:var(--amarillo-osc)}
+.ficha{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px 40px}
+.ficha h3{grid-column:1/-1;font-size:28px;font-weight:400}
+.ficha .bloque{display:grid;gap:10px;align-content:start;min-width:0}
+.ficha ul{margin:0;padding-left:20px;display:grid;gap:10px;font-size:16.5px}
+.ficha .nota{margin:8px 0 0}
+@media (max-width:820px){ .ficha{grid-template-columns:1fr} }
+
+/* Sesiones */
+.filtros{display:grid;gap:12px;background:var(--blanco);border:1px solid var(--gris-200);padding:16px;margin-bottom:16px;font-family:var(--sans)}
+.fila{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.fila .lbl{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--gris-500);font-weight:600;min-width:120px}
+.filtros input[type=search]{flex:1 1 280px;min-width:0;font:inherit;font-size:16px;padding:9px 12px;border:1px solid var(--gris-300);background:var(--fondo);color:var(--tinta);border-radius:0}
+.filtros select{font:inherit;font-size:15px;padding:9px;border:1px solid var(--gris-300);background:var(--fondo);color:var(--tinta);border-radius:0;max-width:100%}
+.chip{font:inherit;font-size:15px;padding:5px 12px;border:1px solid var(--gris-300);background:var(--fondo);color:var(--tinta);cursor:pointer;display:inline-flex;align-items:center;gap:8px;border-radius:0}
+.chip:hover{border-color:var(--tinta)}
+.chip[aria-pressed="true"]{background:var(--tinta);border-color:var(--tinta);color:var(--fondo)}
+.chip[aria-pressed="true"] .n{color:var(--gris-300)}
+.chip .n{color:var(--gris-500);font-variant-numeric:tabular-nums}
+.limpiar{font:inherit;font-size:15px;background:none;border:0;color:var(--tinta);cursor:pointer;text-decoration:underline;text-decoration-color:var(--amarillo-osc);text-decoration-thickness:2px;text-underline-offset:3px;padding:4px}
+.conteo{font-family:var(--sans);font-size:16px;color:var(--gris-700);margin:8px 0}
+.conteo b{color:var(--tinta)}
+.dia{font-family:var(--sans);font-weight:300;font-size:30px;margin:34px 0 6px}
+.hora{font-family:var(--sans);font-weight:700;font-size:15px;letter-spacing:.02em;margin:18px 0 8px;font-variant-numeric:tabular-nums}
+.ses{background:var(--blanco);border:1px solid var(--gris-200);border-left:4px solid var(--c,var(--gris-300));padding:14px 16px;margin:8px 0;display:grid;gap:6px;min-width:0}
+.ses.blk{background:var(--gris-100)}
+.ses-sup{display:flex;gap:14px;justify-content:space-between;align-items:flex-start}
+.ses h4{font-size:18px;line-height:1.3}
+.ses .info{font-family:var(--sans);font-size:15px;color:var(--gris-700)}
+.ses .inst{font-family:var(--sans);font-size:15.5px;font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:6px;font-family:var(--sans)}
+.tag{font-size:13px;padding:1px 8px;background:var(--gris-100);color:var(--gris-700)}
+.tag.d{background:var(--cbg);color:var(--c);font-weight:600}
+.tag.p{background:none;border:1px solid var(--gris-300)}
+.tag.cu{background:none;border:1px solid var(--amarillo-osc);color:var(--tinta)}
+.mat{flex:none;font-family:var(--sans);font-size:13px;font-weight:600;padding:2px 9px;background:var(--amarillo);color:var(--negro);white-space:nowrap}
+.mat.no{background:var(--gris-100);color:var(--gris-700);font-weight:400}
+.ses details summary{cursor:pointer;font-family:var(--sans);font-size:15px;font-weight:600;width:max-content}
+.ses details p{white-space:pre-line;font-size:16px;margin-top:6px;max-width:80ch}
+.ses .lnk{font-family:var(--sans);font-size:14.5px;color:var(--gris-700);border-left:3px solid var(--amarillo-osc);padding-left:8px}
+.mas{display:block;margin:22px auto 0;font-family:var(--sans);font-size:16px;font-weight:600;padding:10px 20px;border:1px solid var(--tinta);background:var(--blanco);color:var(--tinta);cursor:pointer}
+.mas:hover{background:var(--amarillo)}
+.vacio{padding:36px;text-align:center;color:var(--gris-700)}
+
+/* Recursos */
+.rec{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));border-top:1px solid var(--gris-200);border-left:1px solid var(--gris-200);background:var(--blanco)}
+.rgrupo{padding:18px 20px;border-right:1px solid var(--gris-200);border-bottom:1px solid var(--gris-200);min-width:0}
+.rgrupo h3{font-size:19px;margin-bottom:12px}
+.rgrupo ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.rgrupo li a{overflow-wrap:anywhere}
+.rgrupo li span{display:block;font-family:var(--sans);font-size:14px;color:var(--gris-500)}
+
+/* Método */
+.metodo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));border-top:1px solid var(--gris-200);border-left:1px solid var(--gris-200);margin-bottom:24px;background:var(--blanco)}
+.metodo div{padding:16px 18px;border-right:1px solid var(--gris-200);border-bottom:1px solid var(--gris-200);font-family:var(--sans)}
+.metodo b{display:block;font-weight:300;font-size:34px;line-height:1.1;font-variant-numeric:tabular-nums}
+.metodo span{font-size:15px;color:var(--gris-700)}
+.notas{max-width:72ch;display:grid;gap:10px}
+
+/* Pie */
+.pie{background:var(--negro);color:#d6d5cf;margin-top:72px;font-family:var(--sans);font-size:15px}
+.pie .in{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:28px;padding-block:40px 48px}
+.pie h2{font-family:var(--sans);font-size:20px;font-weight:600;color:var(--fondo);margin-bottom:8px}
+.pie .etq{color:var(--gris-300);margin-bottom:8px}
+.pie a{color:var(--fondo)}
+.pie a:hover{color:var(--negro)}
+.pie ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+@media (max-width:760px){ .pie .in{grid-template-columns:1fr} }
+
+/* Capas y páginas */
+.capa{display:inline-flex;align-items:center;gap:8px;font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--negro);background:var(--amarillo);padding:3px 10px;margin-bottom:12px}
+.miga{font-family:var(--sans);font-size:15px;color:var(--gris-300);margin-bottom:14px}
+.miga a{color:var(--fondo)}
+.miga a:hover{color:var(--negro)}
+.heroe.corto .in{grid-template-columns:minmax(0,1fr);padding-block:44px}
+.heroe.corto h1{font-size:clamp(32px,4vw,46px);margin-bottom:12px}
+.rutas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--gris-200);border-left:1px solid var(--gris-200);background:var(--blanco)}
+.ruta{padding:22px 22px 24px;border-right:1px solid var(--gris-200);border-bottom:1px solid var(--gris-200);display:flex;flex-direction:column;gap:10px;min-width:0}
+.ruta .capa{align-self:flex-start;margin:0}
+.ruta h3{font-size:22px;font-weight:400}
+.ruta p{font-size:16px;color:var(--gris-900)}
+.ruta ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-family:var(--sans);font-size:16px}
+.ruta .ir{margin-top:auto;font-family:var(--sans);font-weight:600}
+@media (max-width:900px){ .rutas{grid-template-columns:1fr} }
+.lista-areas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));border-top:1px solid var(--gris-200);border-left:1px solid var(--gris-200);background:var(--blanco)}
+.lista-areas a{display:flex;flex-direction:column;gap:6px;padding:20px 22px;border-right:1px solid var(--gris-200);border-bottom:1px solid var(--gris-200);text-decoration:none}
+.lista-areas a:hover{background:var(--amarillo-claro)}
+.lista-areas strong{font-family:var(--sans);font-size:20px;font-weight:600}
+.lista-areas span{font-size:15.5px;color:var(--gris-700)}
+.destacadas{display:grid;gap:0;border-top:1px solid var(--gris-200)}
+.dest{padding:16px 0;border-bottom:1px solid var(--gris-200);display:grid;gap:4px}
+.dest h4{font-size:18px}
+.dest .info{font-family:var(--sans);font-size:15px;color:var(--gris-700)}
+.dest .inst{font-family:var(--sans);font-size:15.5px;font-weight:600}
+.dest details summary{cursor:pointer;font-family:var(--sans);font-size:15px;font-weight:600;width:max-content}
+.dest details p{font-size:16px;margin-top:6px;max-width:80ch;white-space:pre-line}
+.boton{display:inline-block;font-family:var(--sans);font-size:16px;font-weight:600;padding:10px 18px;border:1px solid var(--tinta);background:var(--blanco);text-decoration:none;margin-top:18px}
+.boton:hover{background:var(--amarillo)}
+.barras{list-style:none;padding:0;margin:18px 0 0;max-width:760px}.barras li{margin:0 0 18px}.bar-cab{display:flex;gap:12px;align-items:baseline;font-family:var(--sans);font-size:17px}.bar-cab b{font-size:24px;min-width:30px}.bar{height:10px;background:var(--gris-100);margin:6px 0}.bar i{display:block;height:100%;background:var(--amarillo)}.barras p{margin:4px 0 0;color:var(--gris-700, #444)}.lista-preg{max-width:760px}.lista-preg li{margin:0 0 8px}
+.marco .num,.marcosnav .num{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;background:var(--negro);color:var(--amarillo);font-family:var(--sans);font-size:14px;font-weight:700;margin-right:10px;flex:none}
+.marco{--c:var(--negro);--cbg:var(--amarillo-claro)}
+.pregunta{font-family:var(--sans);font-size:18px;font-weight:600;margin:6px 0 8px}
+.siguiente{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:56px;border-top:1px solid var(--gris-200);padding-top:24px;font-family:var(--sans)}
+.siguiente a{text-decoration:none;padding:14px 16px;border:1px solid var(--gris-200);background:var(--blanco);display:grid;gap:2px}
+.siguiente a:hover{background:var(--amarillo-claro)}
+.siguiente small{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--gris-500);font-weight:600}
+.siguiente .der{text-align:right}
+@media (max-width:640px){ .siguiente{grid-template-columns:1fr} .siguiente .der{text-align:left} }
+</style>
+
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cabezote"><div class="in">
+<a class="marca" href="../index.html"><img class="marca-logo" src="../logo-led.png" alt="Laboratorio Educativo Digital, Universidad de los Andes" width="115" height="44"><span class="marca-t">EDUCAUSE 2026 · Diseño instruccional e IA</span></a>
+<nav class="menu" aria-label="Secciones"><a href="../index.html">Inicio</a><a href="../dimensiones.html">Dimensiones</a><a href="../participantes.html">Participantes</a><a href="../areas/index.html" class="on" aria-current="page">Áreas</a><a href="../sesiones.html">Sesiones</a><a href="../recursos.html">Recursos</a></nav>
+</div></header>
+<div class="heroe corto"><div class="in"><div><div class="miga"><a href="../index.html">Inicio</a> / <a href="../areas/index.html">Áreas</a> / DIDACTA</div><span class="capa">Capa 2 · Lectura de 5 minutos</span><span class="etq">Ficha por área</span>
+<h1>DIDACTA</h1><p class="lead">DIDACTA recibe en 2027 la estrategia de IA generativa para la docencia, y Conecta-TE se parece mucho a los equipos que presentaron. El simposio deja dos tareas para el área: decidir a qué se dedica la capacidad que libera la IA antes de que la demanda la absorba, y cuidar el juicio de diseño cuando la IA escribe el primer borrador.</p></div></div></div>
+<main id="contenido">
+<section class="in"><div class="ficha">
+<div class="bloque"><span class="etq">Qué vimos</span><ul><li>Equipos de diseño que construyen sus propias herramientas. University of Pittsburgh pasó de revisiones manuales de 4 a 8 horas por curso a una primera pasada asistida de unos tres minutos, y su calculadora de tiempo de aprendizaje compara cada curso con el estándar de 45 horas por crédito.</li><li>Apoyo docente fuera del horario laboral. Harvard Medical School unió su sitio de recursos docentes con 11 o 12 bots sobre objetivos, diseño universal, aprendizaje activo y rúbricas; el bot de rediseño de tareas clasifica cada actividad en rojo, amarillo o verde según cuánto uso de IA admite.</li><li>Formación en ciclos cortos con producto visible. La microbeca de Bakersfield College acompaña a cada profesor durante un mes en un solo cambio, y Duke University formó a su propio equipo con sprints semanales que terminaron en prototipos mínimos viables.</li><li>Decisiones que nadie ha asignado. Washington University in St. Louis decide qué delegar con cuatro preguntas (si la tarea es repetible, verificable, relacional o de alto riesgo), y las cohortes de EDUCAUSE mostraron que casi ningún equipo documenta cuándo corrige a la IA.</li><li>Lo que los propios diseñadores priorizan. En la actividad grupal del simposio, 14 de 19 grupos dijeron que lo humano que no quieren perder es la relación con los profesores, y 8 invertirían en ella el tiempo que libere la IA. Entre las preguntas que se llevaron está cómo asegurar la calidad de los bots que se construyen para otros.</li></ul></div>
+<div class="bloque"><span class="etq">Por qué le importa al área</span><p>DIDACTA recibe en 2027 la estrategia de IA generativa para la docencia, y Conecta-TE se parece mucho a los equipos que presentaron. El simposio deja dos tareas para el área: decidir a qué se dedica la capacidad que libera la IA antes de que la demanda la absorba, y cuidar el juicio de diseño cuando la IA escribe el primer borrador.</p>
+<div class="nota"><h4>Recomendaciones</h4><ol><li>Clasificar las tareas recurrentes de Conecta-TE con las cuatro preguntas de Washington University in St. Louis y firmar un compromiso de redirección a seis meses con un indicador; los informes de gestión mostrarían las horas reinvertidas junto al número de cursos producidos.</li><li>Acordar una tabla de decisiones con dueño para el uso de IA en el diseño de cursos (qué redacta la IA, qué revisa el profesor y en qué paso, cómo cambian los plazos, qué datos entran en cada herramienta), con la participación de TI y de quien vela por la protección de datos personales.</li><li>Hacer con el LED una prueba de concepto de un revisor de calidad de cursos contra los criterios que ya usa Conecta-TE, con errores sembrados a propósito para medir cuántos hallazgos inventa y cuánto tiempo ahorra.</li></ol></div></div></div></section>
+<section class="in"><div class="cab-sec"><span class="etq">Para ir más a fondo</span><h2>Sesiones destacadas para DIDACTA</h2><p>Una selección de 10 de las 14 sesiones relacionadas con esta área. Se priorizan las que tienen materiales publicados por sus ponentes, disponibles para la comunidad Uniandes en la carpeta del LED (enlace próximamente).</p></div>
+<div class="destacadas"><div class="dest"><h4>¿Para qué diseñamos? Recentrar el diseño instruccional en la era de la IA</h4><div class="info">Lunes 7 de diciembre · 12:15 · 1 material (materiales para la comunidad Uniandes, enlace próximamente)</div>
+<div class="inst">Northeastern University</div><details><summary>Descripción</summary><p>La IA facilita generar contenido y, al mismo tiempo, hace más visible el trabajo profundo del diseño. En esta sesión de apertura, los participantes exploran cómo la IA está cambiando los propósitos, las relaciones y las prácticas del diseño instruccional. La conversación pasa de hablar de herramientas a hablar del propósito del aprendizaje, del juicio profesional y de las condiciones que ayudan a las personas a aprender y a decidir bien.</p></details></div><div class="dest"><h4>UnBlooms: diseñar para la capacidad humana, de la descarga a la rendición cognitiva</h4><div class="info">Lunes 7 de diciembre · 12:45 · 1 material (materiales para la comunidad Uniandes, enlace próximamente)</div>
+<div class="inst">University of California, Los Angeles</div><details><summary>Descripción</summary><p>La IA hace cada vez más fácil que los estudiantes deleguen no solo tareas, sino también el razonamiento, el juicio y la toma de decisiones. Esta sesión interactiva presenta UnBlooms™, un marco para distinguir la descarga cognitiva productiva de la rendición cognitiva y para diseñar aprendizajes que mantengan el pensamiento importante en manos de la persona. Los participantes exploran cómo el diseño instruccional puede pasar de optimizar el desempeño asistido por IA a construir capacidad humana duradera: lo que los estudiantes pueden notar, cuestionar, explicar, defender y, al final, hacer sin IA.</p></details></div><div class="dest"><h4>¿Qué estamos evaluando realmente? Repensar la evidencia de aprendizaje en la era de la IA</h4><div class="info">Lunes 7 de diciembre · 13:00 · 1 material (materiales para la comunidad Uniandes, enlace próximamente)</div>
+<div class="inst">University of Arizona · Arden University</div><details><summary>Descripción</summary><p>Buena parte de la conversación sobre IA y evaluación se ha centrado en la integridad académica, es decir, en detectar, restringir y sospechar de los estudiantes. Esta sesión invita a quienes diseñan experiencias de aprendizaje (profesores, diseñadores instruccionales o directivos académicos) a otra conversación, una que pregunta si nuestras evaluaciones miden de verdad un aprendizaje profundo y significativo. Al fin y al cabo, una evaluación que la IA resuelve con facilidad debió repensarse mucho antes de que llegara la IA. Con base en la teoría del aprendizaje experiencial, la investigación sobre metacognición y el diseño centrado en el acceso, la sesión explora qué hace auténtica una evaluación y cómo la IA puede apoyar ese trabajo, desde criterios construidos con los estudiantes hasta la retroalimentación formativa y la evidencia de crecimiento en el tiempo. Luego presenta la taxonomía Dimensions of AI Literacies, desarrollada en una investigación encargada por UNESCO IITE en seis continentes, para mostrar las alfabetizaciones en IA que usan y desarrollan los educadores y diseñadores al rediseñar, y las que usan y desarrollan los estudiantes al resolver las evaluaciones auténticas que resultan.</p></details></div><div class="dest"><h4>Si la IA puede hacer nuestro trabajo, ¿qué trabajo deberíamos hacer?</h4><div class="info">Lunes 7 de diciembre · 14:10 · 1 material (materiales para la comunidad Uniandes, enlace próximamente)</div>
+<div class="inst">University of Arizona Global Campus</div><details><summary>Descripción</summary><p>La IA generativa puede redactar resultados de aprendizaje, sugerir actividades, revisar el lenguaje de un curso y analizar materiales en segundos. Pero producir un artefacto instruccional no equivale a diseñar para el aprendizaje. La sesión presenta una forma (deliberadamente) simple de pensar dónde ha aportado valor la IA en el proceso de diseño de University of Arizona Global Campus, como acelerador que ayuda a iniciar y estructurar el trabajo y como multiplicador que ayuda a cuestionar, afinar y fortalecer lo que ya existe. A partir de ahí examina qué significa eso para la experiencia humana que lidera el proceso, desde el conocimiento institucional sobre los estudiantes y el contexto hasta el criterio experto sobre propósito, alineación y el tipo de aprendizaje que de verdad se busca. También considera qué pasa cuando parte del trabajo de producción toma menos tiempo, y dónde se puede hacer más, mejor o de otra manera.</p></details></div><div class="dest"><h4>Reimaginar el trabajo de diseño instruccional con IA</h4><div class="info">Lunes 7 de diciembre · 14:30 · 1 material (materiales para la comunidad Uniandes, enlace próximamente)</div>
+<div class="inst">University of Pittsburgh</div><details><summary>Descripción</summary><p>A medida que la IA generativa se integra en la práctica del diseño instruccional, su mayor impacto está en cómo se organiza el trabajo de diseño, más que en la velocidad para crear contenido. En University of Pittsburgh se exploran flujos de trabajo con IA, pensados para escalar, que apoyan la elaboración de documentos de diseño de cursos, el aseguramiento de la calidad, la revisión y orientación sobre derechos de autor y el análisis del tiempo de aprendizaje. En conjunto, estas iniciativas muestran cómo la IA puede redistribuir el trabajo dentro de una organización de diseño instruccional y crear capacidad a escala.</p></details></div><div class="dest"><h4>Más allá de la eficiencia: recuperar capacidad de diseño para alianzas pedagógicas cercanas</h4><div class="info">Lunes 7 de diciembre · 14:50 · 1 material (materiales para la comunidad Uniandes, enlace próximamente)</div>
+<div class="inst">Washington University in St. Louis</div><details><summary>Descripción</summary><p>Cuando la IA generativa agiliza los flujos básicos del diseño instruccional, desde los primeros esquemas de un curso hasta los borradores de preguntas de evaluación, surge una pregunta para quienes dirigen: ¿qué hacemos con el tiempo que ahorramos? Los equipos de diseño instruccional tienen la oportunidad estratégica de dirigir esa capacidad hacia trabajo humano de alto impacto que la IA no puede replicar, en vez de simplemente producir más cursos. La sesión explora cómo los equipos pasan de producir contenido a ser socios pedagógicos estratégicos, con marcos prácticos para identificar las tareas de bajo valor que se pueden delegar a la IA y modelos para reasignar esa capacidad al desarrollo profesoral, las iniciativas de diseño universal para el aprendizaje, la analítica de aprendizaje compleja y la integración ética de la IA. Los participantes se llevan un ejercicio de mapeo estratégico para evaluar y reorientar las prioridades de su propio equipo.</p></details></div><div class="dest"><h4>Hacer espacio para el trabajo que amo: un enfoque humano de la IA en el diseño instruccional</h4><div class="info">Miércoles 9 de diciembre · 12:15 · 1 material (materiales para la comunidad Uniandes, enlace próximamente)</div>
+<div class="inst">University of Tennessee at Chattanooga</div><details><summary>Descripción</summary><p>La IA ya es parte de la práctica diaria de muchos diseñadores instruccionales, para reducir la fricción en procesos que los frenan y sin reemplazar el trabajo de diseño. Usada con intención, la IA puede abrir espacio para lo que está en el centro del diseño instruccional: pensar a fondo, resolver problemas complejos, experimentar con ideas, colaborar con profesores y diseñar experiencias de aprendizaje significativas. La sesión muestra cómo una diseñadora instruccional encontró su ritmo con la IA, dónde la incorpora a sus procesos, dónde decide no hacerlo y cómo esa relación cambió su manera de trabajar. Más allá de la productividad o de hacer más con menos, considera cómo la IA puede dejar espacio para las dimensiones creativas, relacionales y profundamente humanas del diseño instruccional.</p></details></div><div class="dest"><h4>Pequeños cambios, gran impacto: microalianzas con profesores en la era de la IA</h4><div class="info">Miércoles 9 de diciembre · 12:30 · 1 material (materiales para la comunidad Uniandes, enlace próximamente)</div>
+<div class="inst">Bakersfield College</div><details><summary>Descripción</summary><p>Adaptar la enseñanza en la era de la IA puede ser una tarea abrumadora para los profesores. Esta charla presenta las microbecas (microfellowships), una forma de involucrar a los profesores en sprints de diseño cortos en los que cada uno identifica y rediseña un solo aspecto de su curso. Al final de la sesión, los participantes pueden adaptar un plan de microbeca a su propio contexto institucional.</p></details></div><div class="dest"><h4>Ayuda con un clic: un centro de desarrollo profesoral disponible 24/7</h4><div class="info">Miércoles 9 de diciembre · 12:45 · 1 material (materiales para la comunidad Uniandes, enlace próximamente)</div>
+<div class="inst">Harvard University</div><details><summary>Descripción</summary><p>Los profesores de Harvard Medical School combinan docencia, investigación, atención clínica y mentoría. Un modelo de apoyo basado en formaciones aisladas y consultas uno a uno no lograba llegarles en el momento en que lo necesitaban. Los equipos de Innovación y Erudición en Educación de Posgrado y de Tecnologías para la Enseñanza y el Aprendizaje respondieron con un sitio compartido en Canvas que reúne orientaciones pedagógicas y de tecnología educativa basadas en evidencia, en módulos que van desde la inducción de profesores hasta la IA en la enseñanza. Incorporaron tutorbots entrenados en esos mismos principios para volver el sitio interactivo y disponible las 24 horas. La sesión usa ese desarrollo como caso para mostrar cómo la IA redistribuye el trabajo de diseño instruccional: demuestra un tutorbot, invita a probarlo y detalla qué cambió detrás de escena (las consultas que los equipos ya no atienden, el trabajo nuevo de curaduría, el diseño de salvaguardas y la revisión de respuestas, y las capacidades que ganaron valor). Los participantes se llevan un modelo adaptable y un recuento franco de sus ventajas y costos.</p></details></div><div class="dest"><h4>La ventaja del diseñador instruccional con IA</h4><div class="info">Miércoles 9 de diciembre · 13:00 · 1 material (materiales para la comunidad Uniandes, enlace próximamente)</div>
+<div class="inst">University of Pennsylvania</div><details><summary>Descripción</summary><p>A medida que la IA generativa se vuelve más capaz de apoyar el diseño instruccional, la pregunta cambia de «¿qué puede hacer la IA generativa?» a «¿cómo deberían trabajar con ella los diseñadores instruccionales?». Con el pensamiento de diseño como marco, la sesión comparte tres ejemplos de la práctica de la ponente con IA generativa, entre ellos la creación de evaluaciones a partir de contenido en video y texto y la aceleración de la actualización profesional. A partir de esos experimentos iterativos, muestra dónde la IA aceleró el proceso de diseño, dónde se quedó corta y dónde el juicio del diseñador siguió siendo indispensable. Cierra con una mirada a cómo la IA puede llevar a los diseñadores hacia responsabilidades de mayor valor, como el diseño estratégico, el aseguramiento de la calidad, el trabajo con profesores, las prácticas de instrucción a la IA y la formación de los profesores en IA.</p></details></div></div>
+<a class="boton" href="../sesiones.html?area=didacta">Ver las 14 sesiones relacionadas con DIDACTA</a>
+<div class="nota gris" style="border-left-color:var(--gris-500);background:var(--gris-100)"><p>¿Quiere el panorama general? Lea el <a href="../index.html">resumen de 2 minutos</a> o <a href="../dimensiones.html">las cuatro dimensiones</a>.</p></div>
+<nav class="siguiente" aria-label="Continuar leyendo"><a href="index.html"><small>Anterior</small>Todas las áreas</a><a class="der" href="educon.html"><small>Siguiente</small>Educación Continua</a></nav></section></main>
+<footer class="pie"><div class="in">
+<div><h2>EDUCAUSE Symposium | Instructional Design in the Age of AI: Rethinking Roles, Work, and Capacity</h2><p>Síntesis del Laboratorio Educativo Digital (LED). Vicerrectoría Académica, Universidad de los Andes. Preparada con apoyo de Claude.</p></div>
+<div><span class="etq">Secciones</span><ul><li><a href="../index.html">Inicio</a></li><li><a href="../dimensiones.html">Dimensiones</a></li><li><a href="../participantes.html">Participantes</a></li><li><a href="../areas/index.html">Áreas</a></li><li><a href="../sesiones.html">Sesiones</a></li><li><a href="../recursos.html">Recursos</a></li></ul></div>
+<div><span class="etq">Actualización</span><p>Contenido con corte al 20 de diciembre de 2026. Incluye los materiales publicados por los ponentes después del evento.</p></div>
+</div></footer>
+
+</body>
+</html>
